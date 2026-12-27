@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/s1mxpl3"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-000000?style=for-the-badge&labelColor=000000&logo=github&logoColor=white" alt="GitHub: follow"></a>
+  <a href="https://github.com/y67xz"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-000000?style=for-the-badge&labelColor=000000&logo=github&logoColor=white" alt="GitHub: follow"></a>
   <img src="https://img.shields.io/badge/CODE-TYPESCRIPT-000000?style=for-the-badge&labelColor=000000&logo=typescript&logoColor=white" alt="Code: TypeScript">
   <img src="https://img.shields.io/badge/STATUS-AWAKE-000000?style=for-the-badge&labelColor=000000" alt="Status: awake">
 </p>

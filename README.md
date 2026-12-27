@@ -31,7 +31,7 @@
 
 <img src="line.png" width="100%" alt="">
 
-<img src="cat.png" align="left" width="170" hspace="12" alt="black cat looking out of the dark">
+<img src="cat2.png" align="left" width="170" hspace="12" alt="black cat looking out of the dark">
 
 <p>
   <img src="https://img.shields.io/badge/BEYOND%20THE%20CODE-000000?style=for-the-badge" alt="Beyond the code">

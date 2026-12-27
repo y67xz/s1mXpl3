@@ -37,11 +37,12 @@
   <img src="https://img.shields.io/badge/BEYOND%20THE%20CODE-000000?style=for-the-badge" alt="Beyond the code">
 </p>
 
-<h3>Night owl, car person, dark theme only</h3>
+<h3>// everything compiles, nothing feels fixed</h3>
 
 <p>
-  I fix bugs at 4 am and call it a hobby. I have opinions about<br>
-  fast cars and faster load times, and I will not use a light theme.
+  I stay up until 4 am fixing things nobody will notice,<br>
+  because code tells you why it broke. People never do.<br>
+  Some of me is still commented out.
 </p>
 
 <br clear="both">

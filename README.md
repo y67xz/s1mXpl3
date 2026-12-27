@@ -13,7 +13,7 @@
 
 <img src="line.png" width="100%" alt="">
 
-<img src="crow.png" align="right" width="170" alt="ink painting of a crow on a branch">
+<img src="crow.png" align="right" width="170" hspace="12" alt="ink painting of a crow on a branch">
 
 <p align="right">
   <img src="https://img.shields.io/badge/HEY%20IT%27S%20S1MXPL3-000000?style=for-the-badge" alt="HEY IT%27S S1MXPL3">
@@ -31,13 +31,13 @@
 
 <img src="line.png" width="100%" alt="">
 
-<img src="cat.png" align="left" width="170" alt="black and white cat sticking its tongue out">
+<img src="cat.png" align="left" width="170" hspace="12" alt="black cat looking out of the dark">
 
 <p>
-  &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/BEYOND%20THE%20CODE-000000?style=for-the-badge" alt="Beyond the code">
+  <img src="https://img.shields.io/badge/BEYOND%20THE%20CODE-000000?style=for-the-badge" alt="Beyond the code">
 </p>
 
-<h3>&nbsp;&nbsp;&nbsp;&nbsp;Night owl, car person, dark theme only</h3>
+<h3>Night owl, car person, dark theme only</h3>
 
 <p>
   I fix bugs at 4 am and call it a hobby. I have opinions about<br>

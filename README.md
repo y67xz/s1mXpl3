@@ -1,49 +1,47 @@
-<img src="hero.gif" width="100%" alt="s1mxpl3: a hooded figure and a cat on a rooftop under a big moon">
+<img src="banner.png" width="100%" alt="Less talk, more commits">
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TYPESCRIPT-000000?style=for-the-badge&logo=typescript&logoColor=eae6de" alt="TYPESCRIPT">
-  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=eae6de" alt="JAVASCRIPT">
-  <img src="https://img.shields.io/badge/NODE.JS-000000?style=for-the-badge&logo=nodedotjs&logoColor=eae6de" alt="NODE.JS">
-  <img src="https://img.shields.io/badge/NEXT.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=eae6de" alt="NEXT.JS">
-  <img src="https://img.shields.io/badge/POSTGRES-000000?style=for-the-badge&logo=postgresql&logoColor=eae6de" alt="POSTGRES">
-  <img src="https://img.shields.io/badge/REDIS-000000?style=for-the-badge&logo=redis&logoColor=eae6de" alt="REDIS">
+  I write bots, dashboards and the APIs behind them. Mostly at night, mostly in TypeScript.<br>
+  Small things that work, looking clean while they do it.
+</p>
+
+<p align="center">
+  <a href="https://github.com/s1mxpl3"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-000000?style=for-the-badge&labelColor=000000&logo=github&logoColor=white" alt="GitHub: follow"></a>
+  <img src="https://img.shields.io/badge/CODE-TYPESCRIPT-000000?style=for-the-badge&labelColor=000000&logo=typescript&logoColor=white" alt="Code: TypeScript">
+  <img src="https://img.shields.io/badge/STATUS-AWAKE-000000?style=for-the-badge&labelColor=000000" alt="Status: awake">
 </p>
 
 <img src="line.png" width="100%" alt="">
 
-<img src="skull.gif" align="left" width="190" alt="a pixel skull wearing headphones">
+<img src="crow.png" align="right" width="170" alt="ink painting of a crow on a branch">
 
-### who is s1mxpl3?
+<p align="right">
+  <img src="https://img.shields.io/badge/HEY%20IT%27S%20S1MXPL3-000000?style=for-the-badge" alt="HEY IT%27S S1MXPL3">
+</p>
 
-I write bots, web apps and the APIs behind them, mostly at night. I like things that are small, fast and quiet, and dark themes that stay dark.
+<h3 align="right">Bot developer</h3>
 
-`location: unknown`<br>
-`status: awake`
+<p align="right">
+  Discord bots with moderation, music and games,<br>
+  web dashboards to run them without typing a command,<br>
+  and Node.js, Postgres and Redis underneath.
+</p>
 
 <br clear="both">
 
 <img src="line.png" width="100%" alt="">
 
-<img src="tv.gif" align="right" width="300" alt="an old television running a terminal">
+<img src="cat.png" align="left" width="170" alt="black and white cat sticking its tongue out">
 
-### things i build
-
-`BOTS` &nbsp; they moderate, play music and answer at 4 am so nobody has to.
-
-`DASHBOARDS` &nbsp; buttons for people who do not want to type commands.
-
-`APIS` &nbsp; the part nobody sees, until it breaks.
-
-<br clear="both">
-
-<img src="line.png" width="100%" alt="">
-
-<img src="logs.png" width="100%" alt="developer logs: it works, do not touch it; something broke; fixed nothing, felt great; sleep is for weak builds; working on it (maybe)">
-
-<img src="line.png" width="100%" alt="">
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=s1mxpl3&bg_color=0d1117&color=eae6de&title_color=eae6de&line=eae6de&point=962636&area=true&area_color=eae6de&hide_border=true&custom_title=signal" width="100%" alt="contribution graph">
+<p>
+  &nbsp;&nbsp;&nbsp;&nbsp;<img src="https://img.shields.io/badge/BEYOND%20THE%20CODE-000000?style=for-the-badge" alt="Beyond the code">
 </p>
 
-> Code is never finished. It only gets slightly less terrible over time.
+<h3>&nbsp;&nbsp;&nbsp;&nbsp;Night owl, car person, dark theme only</h3>
+
+<p>
+  I fix bugs at 4 am and call it a hobby. I have opinions about<br>
+  fast cars and faster load times, and I will not use a light theme.
+</p>
+
+<br clear="both">
